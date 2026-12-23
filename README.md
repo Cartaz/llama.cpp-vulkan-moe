@@ -1,3 +1,13 @@
+# llama.cpp-vulkan-moe
+
+> Experimental fork of [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp) (baseline v0.5.0) for faster local Mixture-of-Experts inference on a consumer AMD GPU (RX 6800 16 GB, Vulkan/RADV, CachyOS): expert routing analysis, GPU expert caching and reproducible benchmarks.
+>
+> **Status (9 October 2026):** research in progress. The experimental options are off by default, the milestones are only partially tested and no new default configuration has been promoted. The work lives on the `experiment/moe-*` branches; the latest one, with the roadmap and measurements (in Italian), is [`experiment/moe-milestones-0-3-validation`](https://github.com/Cartaz/llama.cpp-vulkan-moe/blob/experiment/moe-milestones-0-3-validation/roadmap.md).
+>
+> The text below is the upstream README.
+
+---
+
 # llama.cpp
 
 ![llama](https://raw.githubusercontent.com/ggml-org/llama.brand/refs/heads/master/cover/llama-cpp/cover-llama-cpp-dark.svg)
